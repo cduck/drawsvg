@@ -37,6 +37,8 @@ setup(
             'numpy>=1.16,<3',
             'imageio~=2.5',
             'imageio_ffmpeg~=0.4',
+            # >=8.3.2 uses the transparency index for GIF disposal-2 clearing
+            'Pillow>=8.3.2',
         ],
         'color': [
             'pwkit~=1.0',
@@ -47,6 +49,7 @@ setup(
             'numpy>=1.16,<3',
             'imageio~=2.5',
             'imageio_ffmpeg~=0.4',
+            'Pillow>=8.3.2',
             'pwkit~=1.0',
         ],
         'dev': [
